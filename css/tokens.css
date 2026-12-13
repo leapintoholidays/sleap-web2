@@ -1,0 +1,77 @@
+/* =========================================================
+   SLEAP · Tokens de diseño
+   Mismos nombres y valores que las variables del archivo de Figma.
+   Para cambiar la identidad (colores, radios, espaciados) edita SOLO este archivo.
+   ========================================================= */
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("../assets/fonts/fraunces-latin-full-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../assets/fonts/dm-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Color · paleta */
+  --color-hueso: #F3EFE6;
+  --color-arena: #D4C1A5;
+  --color-marino: #0E2445;
+  --color-topo: #9B8874;
+  --color-oliva: #858675;
+
+  /* Color · sistema */
+  --color-error: #9C4632;
+  --color-error-fondo: #F1DDD3;
+  --color-ok: #5F6052;
+  --color-ok-fondo: #E3E3D8;
+
+  /* Espaciado (base 8 px) */
+  --espacio-4: 4px;
+  --espacio-8: 8px;
+  --espacio-12: 12px;
+  --espacio-16: 16px;
+  --espacio-24: 24px;
+  --espacio-32: 32px;
+  --espacio-48: 48px;
+  --espacio-64: 64px;
+  --espacio-96: 96px;
+  --espacio-120: 120px;
+
+  /* Radios */
+  --radio-sm: 12px;
+  --radio-md: 16px;
+  --radio-pildora: 999px;
+
+  /* Tipografía */
+  --fuente-titular: "Fraunces", Georgia, "Times New Roman", serif;
+  --fuente-texto: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Layout */
+  --ancho-max: 1440px;
+  --margen: 96px;          /* margen lateral de las secciones */
+  --barra-h: 44px;         /* barra de anuncios */
+  --cabecera-h: 72px;      /* cabecera */
+
+  /* Movimiento */
+  --t: 250ms;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@media (max-width: 1100px) {
+  :root { --margen: 48px; }
+}
+@media (max-width: 767px) {
+  :root {
+    --margen: 24px;
+    --barra-h: 40px;
+    --cabecera-h: 64px;
+  }
+}

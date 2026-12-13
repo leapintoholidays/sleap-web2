@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SLEAP · Ropa de cama y toallas para descansar mejor</title>
+  <meta name="description" content="Ropa de cama y toallas de las mejores marcas, elegidas por su tacto y su calidad.">
+  <meta name="theme-color" content="#0E2445">
+  <link rel="icon" href="assets/logo/sleap-favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo/sleap-favicon-512.png">
+  <link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="home" data-header="transparent">
+<main id="contenido">
+  <!-- Hero: para poner una foto, añade style="--hero-img:url('assets/img/hero.jpg')" a esta sección -->
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <div class="hero__content">
+      <h1 class="t-hero" id="hero-title">Descansa mejor, cada noche</h1>
+      <p class="t-subtitulo measure">Ropa de cama y toallas de las mejores marcas, elegidas por su tacto y su calidad.</p>
+      <div class="hero__cta">
+        <a class="btn btn--light" href="categoria.html?cat=sabanas">Comprar ropa de cama</a>
+        <a class="btn btn--ghost-light" href="categoria.html?cat=toallas">Ver toallas</a>
+      </div>
+    </div>
+    <p class="hero__note t-peq">Foto de ambiente: dormitorio en tonos arena y lino</p>
+  </section>
+
+  <section class="trust" aria-label="Ventajas de comprar en SLEAP">
+    <div class="trust__grid">
+      <div class="trust__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><div><p class="t-fuerte">Envío gratis</p><p class="t-peq">desde 50 €</p></div></div>
+      <div class="trust__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg><div><p class="t-fuerte">Entrega en 24/48 h</p><p class="t-peq">Península</p></div></div>
+      <div class="trust__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg><div><p class="t-fuerte">Devoluciones fáciles</p><p class="t-peq">14 días</p></div></div>
+      <div class="trust__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><div><p class="t-fuerte">Pago seguro</p><p class="t-peq">Tarjeta, Bizum y más</p></div></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-cats"><div class="wrap">
+    <div class="section-head"><h2 class="t-seccion" id="t-cats">Compra por categoría</h2></div>
+    <div class="cat-grid" id="cats"></div>
+  </div></section>
+
+  <section class="section" aria-labelledby="t-best"><div class="wrap">
+    <div class="section-head"><h2 class="t-seccion" id="t-best">Los más vendidos</h2><a class="t-menu link" href="categoria.html">Ver todo</a></div>
+    <div class="grid-products" id="best"></div>
+  </div></section>
+
+  <section class="section"><div class="wrap split">
+    <div class="ph" data-label="Foto editorial: detalle de lino y roble"></div>
+    <div class="stack-24">
+      <p class="t-menu">Colección</p>
+      <h2 class="t-seccion">Texturas que invitan a quedarse</h2>
+      <p class="measure">Lino lavado, algodón percal y punto grueso. Una selección de tejidos pensada para que tu dormitorio se sienta tranquilo desde el primer día.</p>
+      <a class="btn btn--secondary" href="categoria.html">Descubrir la colección</a>
+    </div>
+  </div></section>
+
+  <section class="section band--marino on-dark"><div class="wrap set-band__grid">
+    <div class="stack-24">
+      <h2 class="t-seccion">Crea tu set a tu medida</h2>
+      <p class="measure">Elige sábanas, funda nórdica y almohadas en la medida de tu cama y ahorra al comprarlas juntas.</p>
+      <a class="btn btn--light" href="crea-tu-set.html">Crear mi set</a>
+    </div>
+    <div class="set-band__tiles" aria-hidden="true">
+      <div class="ph" data-label="Sábanas"></div><div class="ph" style="--ph:var(--color-topo)" data-label="Funda nórdica"></div><div class="ph" style="--ph:var(--color-oliva)" data-label="Almohadas"></div>
+    </div>
+  </div></section>
+
+  <section class="section" aria-labelledby="t-marcas"><div class="wrap stack-24">
+    <h2 class="t-seccion" id="t-marcas">Nuestras marcas</h2>
+    <div class="brands" id="brands"></div>
+  </div></section>
+
+  <section class="section" aria-labelledby="t-rev"><div class="wrap stack-24">
+    <h2 class="t-seccion" id="t-rev">Lo que dicen nuestros clientes</h2>
+    <div class="reviews" id="reviews"></div>
+  </div></section>
+
+  <section class="section" id="preguntas"><div class="wrap"><div class="faq" id="faq"><h2 class="t-seccion">Preguntas frecuentes</h2></div></div></section>
+
+  <section class="section band--arena"><div class="wrap newsletter__grid">
+    <div class="stack-24"><h2 class="t-seccion">Recibe tu descuento de bienvenida</h2><p class="measure">Y las novedades antes que nadie. Sin spam, puedes darte de baja cuando quieras.</p></div>
+    <form class="newsletter__form" id="newsletter-form" novalidate>
+      <div class="newsletter__row">
+        <label class="sr-only" for="nl-email">Correo electrónico</label>
+        <input class="input" id="nl-email" name="email" type="email" placeholder="Tu correo electrónico" autocomplete="email">
+        <button class="btn btn--primary" type="submit">Suscribirme</button>
+      </div>
+      <label class="check t-peq"><input type="checkbox" name="consent"><span>Acepto recibir comunicaciones comerciales</span></label>
+      <div id="newsletter-msg"></div>
+    </form>
+  </div></section>
+</main>
+</body>
+</html>

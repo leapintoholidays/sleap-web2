@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tienda · SLEAP</title>
+  <meta name="description" content="Sábanas, fundas nórdicas, toallas y mantas de las mejores marcas.">
+  <meta name="theme-color" content="#0E2445">
+  <link rel="icon" href="assets/logo/sleap-favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo/sleap-favicon-512.png">
+  <link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="categoria">
+<main id="contenido">
+  <div class="page-title">
+    <p class="crumbs t-peq"><a href="index.html">Inicio</a> / <span id="cat-crumb">Tienda</span></p>
+    <h1 class="t-seccion" id="cat-title">Tienda</h1>
+    <p id="count" aria-live="polite"></p>
+  </div>
+  <div class="catalog">
+    <aside>
+      <button class="btn btn--secondary filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filters">Filtros</button>
+      <div class="filters" id="filters"><h2 class="t-fuerte">Filtros</h2><div id="filters-groups"></div></div>
+    </aside>
+    <section aria-label="Productos">
+      <div class="catalog__tools">
+        <div class="active-filters" id="active"></div>
+        <div class="sort"><label class="t-fuerte" for="sort">Ordenar por:</label>
+          <select class="select" id="sort"><option value="novedades">Novedades</option><option value="precio-asc">Precio: de menor a mayor</option><option value="precio-desc">Precio: de mayor a menor</option><option value="nombre">Nombre</option></select></div>
+      </div>
+      <div class="grid-products grid-products--3" id="grid"></div>
+      <div id="empty"></div>
+      <div class="catalog__more"><p class="t-peq" id="shown"></p><button class="btn btn--secondary" id="more">Cargar más</button></div>
+    </section>
+  </div>
+</main>
+</body>
+</html>
